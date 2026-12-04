@@ -1,6 +1,6 @@
 # Enterprise IT Risk: An Analysis of the City of Chicago Smart-Lighting Grid
 
-**Course:** CIS 260 — Enterprise IT Risk Project  
+**Course:** CIS 260 - Enterprise IT Risk Project  
 **Author:** Asha McClarence  
 **Submission Date:** December 4, 2026  
 **Notebook File:** `McClarence_Asha_CIS260_Project.ipynb`  
@@ -15,7 +15,7 @@ Operating within a reproducible Python 3.10 cloud pipeline in Google Colab, this
 
 * **311 Lighting Maintenance Baseline:** `515,683` completed work orders (`296,673` street circuit all-out tickets; `219,010` alley light outage tickets).
   * **Street Circuit MTTR:** `4.16 days` (`99.9 hours`).
-  * **Alley Fixture MTTR:** `49.43 days` (`1,186.4 hours`) — an **11.9x (`11.88x`)** operational backlog delay.
+  * **Alley Fixture MTTR:** `49.43 days` (`1,186.4 hours`) - an **11.9x (`11.88x`)** operational backlog delay.
   * **Duplicate Noise Rate:** `0.0%` (reflecting upstream 311 intake ticket consolidation).
 * **50-Ward Socioeconomic Equity Analysis:** Pearson correlation of **`r = 0.51`** between ward poverty rate (households earning under $25,000) and mean circuit outage MTTR (`4.06 days` 50-ward mean; Ward 28 at `4.66 days`; Ward 42 downtown underground vault outlier at `5.64 days`).
 * **Public Safety Telemetry (2020–2026):**
@@ -46,9 +46,9 @@ McClarence_A_CIS260_IT_Risk_Project/
 │   ├── quantitative_ale_reduction.png          # Inherent vs. Residual ALE bar chart (300 DPI)
 │   └── mttr_operational_disparity.png          # Street vs. Alley MTTR comparison chart (300 DPI)
 └── README.md
+```
 
-
-Project Quickstart
+## Project Quickstart
 Open in Google Colab: Click the notebook file McClarence_Asha_CIS260_Project.ipynb in this repository and select Open in Colab (or download and upload it to Google Colab).
 
 Prepare Data Directory: Create a folder named Project_Datasets in your Colab session root directory (the notebook also runs os.makedirs("Project_Datasets", exist_ok=True) automatically).
@@ -63,13 +63,15 @@ ACS_5_Year_Data_by_Ward_20260918.csv
 
 Traffic_Crashes_-_Crashes_20260918.csv
 
-Execute Pipeline: Click Runtime → Run all (Ctrl + F9). The notebook will automatically install sodapy, query the live CPD Crime API (ijzp-q8t2) for 1,628,348 records (2020–2026), clean timestamps, calculate MTTR/equity/safety/ALE metrics, and export all 300-DPI charts into Project_Datasets/.
+Execute Pipeline: Click Runtime - Run all (Ctrl + F9). The notebook will automatically install sodapy, query the live CPD Crime API (ijzp-q8t2) for 1,628,348 records (2020–2026), clean timestamps, calculate MTTR/equity/safety/ALE metrics, and export all 300-DPI charts into Project_Datasets/.
 
-Workspace Setup (Local Python Environment)
-To run the pipeline locally instead of Google Colab:
 
-# 1. Clone the repository
-git clone https://github.com/amcclarence/McClarence_A_CIS260_IT_Risk_Project.git
+## Workspace Setup (Local Python Environment)
+
+```bash
+# To run the pipeline locally instead of Google Colab:
+
+# 1. Clone the repository (amcclarence/McClarence_A_CIS260_IT_Risk_Project) and enter the directory
 cd McClarence_A_CIS260_IT_Risk_Project
 
 # 2. Create and activate a Python 3.10+ virtual environment
@@ -81,8 +83,9 @@ pip install pandas numpy matplotlib sodapy jupyter
 
 # 4. Launch Jupyter Notebook
 jupyter notebook McClarence_Asha_CIS260_Project.ipynb
+```
 
-References & Data Sources
+## References & Data Sources
 City of Chicago Data Portal (2026): 311 Service Requests - Street Lights - All Out - Historical, 311 Service Requests - Alley Lights Out - Historical, Traffic Crashes - Crashes, and Crimes - 2020 to 2026 (ijzp-q8t2).
 
 U.S. Census Bureau (2024): 2019–2023 American Community Survey (ACS) 5-Year Estimates by Chicago Ward.
